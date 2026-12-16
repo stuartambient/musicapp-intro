@@ -1,41 +1,74 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
-  <head>
-    <meta charset="UTF-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Musicplayer App</title>
-    <link rel="stylesheet" href="style.css" />
-  </head>
-  <body>
-    <header>
-      <h1>Musicplayer App</h1>
-    </header>
-    <main>
-      <section class="features">
-        <h2>Current Feature Set</h2>
-        <ul>
-          <li>Plays and manages your music using a lightweight database</li>
-          <li>Search through albums and tracks</li>
-          <li>Shuffle tracks and playlists</li>
-          <li>Edit metadata</li>
-          <li>Get album art</li>
-          <li>Mini mode</li>
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#111413">
+  <meta name="description" content="Music Molecule is a desktop music player and catalog for your own collection. Browse albums, build playlists, edit tags, and keep the details in tune.">
+  <title>Music Molecule — Make room for your music</title>
+  <link rel="icon" href="assets/molecule.svg?v=2" type="image/svg+xml">
+  <link rel="stylesheet" href="style.css?v=20261216">
+  <script src="site.js?v=20261216-visualizers" defer></script>
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+  <header class="header wrap">
+    <a class="brand" href="#" aria-label="Music Molecule home"><img src="assets/molecule.svg?v=2" width="38" height="38" alt=""><span>music<span class="brand-light">molecule</span></span></a>
+    <nav aria-label="Main navigation"><a href="#features">Features</a><a href="#inside">Inside the app</a><a href="#questions">Questions</a></nav>
+    <a class="nav-button" href="#download">Get the app</a>
+  </header>
+  <main id="main">
+    <section class="hero wrap" aria-labelledby="hero-heading">
+      <div class="hero-copy">
+        <p class="eyebrow">A desktop home for your collection</p>
+        <h1 id="hero-heading">Your music.<br>All its <em>details.</em></h1>
+        <p class="hero-description">The albums you hunt down. The tracks you keep coming back to. Bring them together in a player that gives your own music collection room to breathe.</p>
+        <div class="actions"><a class="button primary" href="#features">Explore Music Molecule</a><a class="text-link" href="#inside">Take a closer look</a></div>
+        <ul class="hero-tags" aria-label="Music Molecule highlights">
+          <li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m9 5 10 7-10 7Z"/></svg><span>Local playback</span></li>
+          <li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 8C8 2 2 5 2 12s6 10 10 4c4-6 10-3 10-4s-6-10-10-4Z"/></svg><span>Gapless playback</span></li>
+          <li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 6h16M4 12h10M4 18h10m4-5 5 3-5 3Z"/></svg><span>Playlists</span></li>
+          <li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 6h3c5 0 7 12 12 12h3m-4-4 4 4-4 4M3 18h3c2 0 3-2 4-4m4-4c1-2 2-4 4-4h3m-4-4 4 4-4 4"/></svg><span>Shuffled track list</span></li>
+          <li><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="3" width="7" height="7" rx="1"/><rect x="14" y="3" width="7" height="7" rx="1"/><rect x="3" y="14" width="7" height="7" rx="1"/><rect x="14" y="14" width="7" height="7" rx="1"/></svg><span>Music collection browsing</span></li>
+          <li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m14 4 6 6M4 20l2-7L17 2l5 5-11 11-7 2Z"/></svg><span>Tag editing</span></li>
         </ul>
-      </section>
-      <section class="screenshots">
-        <h2>Screenshots</h2>
-        <div class="gallery">
-          <img src="assets/image1.JPG" alt="Screenshot 1" />
-          <img src="assets/image2.JPG" alt="Screenshot 2" />
-          <img src="assets/image3.JPG" alt="Screenshot 3" />
-          <img src="assets/image4.JPG" alt="Screenshot 4" />
-          <img src="assets/image5.JPG" alt="Screenshot 5" />
-          <img src="assets/image6.JPG" alt="Screenshot 6" />
-        </div>
-      </section>
-    </main>
-    <footer>
-      <p>© 2024 Musicplayer App</p>
-    </footer>
-  </body>
+      </div>
+      <div class="hero-art" aria-hidden="true">
+        <div class="orbit orbit-one"></div><div class="orbit orbit-two"></div><span class="orbit-node"></span>
+        <div class="record"><div class="record-grooves"></div><div class="record-label"><img src="assets/molecule.svg?v=2" width="54" height="54" alt=""><span>MUSIC<br>MOLECULE</span><i></i></div></div>
+        <div class="record-note"><span class="tiny-wave"><i></i><i></i><i></i><i></i><i></i></span><span>Good music deserves<br>a place of its own.</span></div>
+        <span class="art-caption">Collected. Connected. Played.</span>
+      </div>
+    </section>
+    <section class="intro wrap section" id="features">
+      <p class="eyebrow">Made for the music you keep</p>
+      <div class="section-heading"><h2>A collection is more<br>than a folder of files.</h2><p>Move between artwork, albums, tracks, and playlists. Then get into the details whenever your library needs a little attention.</p></div>
+      <div class="features">
+        <article class="feature feature-wide"><div class="feature-top"><span class="feature-icon" aria-hidden="true">▦</span><span class="feature-tag">Discover again</span></div><h3>Find the next thing<br>you forgot you loved.</h3><p>Browse album covers or expand albums in a list. Search tracks by their metadata, or choose a genre search when you want to follow a mood.</p><div class="search-illustration" aria-hidden="true"><span class="magnify"></span><span>Find a track, album, or genre</span><kbd>Enter</kbd></div><div class="album-illustration" aria-hidden="true"><div class="sleeve sleeve-a"><span>sound<br>studies</span></div><div class="sleeve sleeve-b"><span>AFTER<br>HOURS</span></div><div class="sleeve sleeve-c"><span>field<br>notes</span></div></div><span class="illustration-note">Illustrative artwork</span></article>
+        <article class="feature"><span class="feature-icon" aria-hidden="true">♫</span><h3>Listen your way.</h3><p>Choose built-in playback or mpv. Keep the full player open, enjoy the artwork, or switch to the compact player. Minimize to the taskbar and hover over the tray icon for artist, title, playback controls, mute, and volume.</p><div class="mini-illustration" aria-hidden="true"><div class="mini-sleeve"></div><div class="mini-lines"><span></span><span></span><div>◀<b>Ⅱ</b>▶</div></div></div></article>
+        <article class="feature"><span class="feature-icon" aria-hidden="true">♡</span><h3>Keep the good ones close.</h3><p>Load your liked tracks as a playlist, open and save M3U playlists, or drop audio files into the player when you want to listen right away.</p><div class="like-illustration" aria-hidden="true"><span>♡</span><div>Your next favourite<br><small>is already in your collection.</small></div></div></article>
+      </div>
+    </section>
+    <section class="details-section section" id="details"><div class="wrap details-grid"><div><p class="eyebrow">For the details people</p><h2>A little order.<br>A lot more music.</h2><p class="section-description">A collection grows. Tags get messy. Artwork goes missing. Music Molecule brings listening and library care into the same place.</p><a class="text-link" href="#inside">See the different views</a></div><div class="detail-list"><article><span aria-hidden="true">≡</span><div><h3>Get your tags in shape</h3><p>Edit a single track in a focused form, or work across multiple files in a table. Preview audio while you edit, with save reports showing any files that need attention.</p></div></article><article><span aria-hidden="true">▧</span><div><h3>Give albums their cover</h3><p>Choose a local image or search for artwork. Album covers and artwork inside individual tracks have their own tools.</p></div></article><article><span aria-hidden="true">⌕</span><div><h3>Keep the catalog in step</h3><p>Run manual or scheduled scans. Use Catalog Report after editing tags in another program, with details on refreshed entries and files needing attention.</p></div></article></div></div></section>
+    <section class="section wrap inside" id="inside"><div class="section-heading"><div><p class="eyebrow">Inside Music Molecule</p><h2>Different views.<br>The same collection.</h2></div><p>From a wall of album covers to the small player beside your work, there’s a view for the way you listen.</p></div>
+      <div class="view-tabs" role="tablist" aria-label="App screenshots">
+        <button id="tab-covers" role="tab" aria-controls="view-panel" aria-selected="true" data-view="covers">Album covers</button>
+        <button id="tab-player" role="tab" aria-controls="view-panel" aria-selected="false" tabindex="-1" data-view="player">Player and lists</button>
+        <button id="tab-browse" role="tab" aria-controls="view-panel" aria-selected="false" tabindex="-1" data-view="browse">Tags browsing</button>
+        <button id="tab-tags" role="tab" aria-controls="view-panel" aria-selected="false" tabindex="-1" data-view="tags">Tag editor</button>
+        <button id="tab-themes" role="tab" aria-controls="view-panel" aria-selected="false" tabindex="-1" data-view="themes">Themes</button>
+        <button id="tab-mini" role="tab" aria-controls="view-panel" aria-selected="false" tabindex="-1" data-view="mini">Compact player</button>
+        <button id="tab-tray" role="tab" aria-controls="view-panel" aria-selected="false" tabindex="-1" data-view="tray">Tray popup</button>
+        <button id="tab-visualizer" role="tab" aria-controls="view-panel" aria-selected="false" tabindex="-1" data-view="visualizer">Visualizer</button>
+      </div>
+      <div class="screenshot-panel" id="view-panel" role="tabpanel" aria-labelledby="tab-covers" tabindex="0"><div class="screenshot-description"><span class="eyebrow" id="view-label">Album covers</span><h3 id="view-title">Let the artwork lead.</h3><p id="view-description">Flip through the visual side of your collection and pick an album to play.</p><div class="screenshot-options" role="group" aria-label="Screenshots in this view"></div><button class="text-link enlarge" type="button">Enlarge screenshot</button></div><div class="screenshot-stage"><img id="view-image" src="assets/album-covers.png" width="800" height="600" alt="Music Molecule Covers view showing album artwork and playback controls" loading="lazy"></div></div>
+      <noscript><p>View all screenshots: <a href="assets/player-lists.png">player with media lists</a> · <a href="assets/tag-editor.png">tag_editor</a> · <a href="assets/catalog-total.png">tag_page</a> · <a href="assets/catalog-artists.png">tag_page_2</a> · <a href="assets/catalog-genres.png">tag_page_3</a> · <a href="assets/catalog-directories.png">tag_page_4</a> · <a href="assets/album-covers.png">album_covers_window</a> · <a href="assets/player.png">fs_player</a> · <a href="assets/light-theme.png">Light_and_Dark_themes</a> · <a href="assets/mini-player.png">compact player</a> · <a href="assets/mini-player-details.png">min-player</a> · <a href="assets/tray-popup.png">Tray popup</a> · <a href="assets/visualizer-1.png">frequency visualizer</a> · <a href="assets/visualizer-2.png">particle visualizer</a> · <a href="assets/visualizer-3.png">organic visualizer</a>.</p></noscript>
+    </section>
+    <section class="catalog-band"><div class="wrap"><div><p class="eyebrow">Small favourites. Big collections.</p><h2>Room to keep collecting.</h2></div><p>Progressive playlist loading, paged library views, and visible scan progress help you stay oriented as your collection grows.</p></div></section>
+    <section class="section wrap questions" id="questions"><div><p class="eyebrow">A few things to know</p><h2>Before you<br>press play.</h2></div><div class="faq"><details open><summary>Where does the music come from?</summary><p>Your own audio files. Add the folders you want Music Molecule to catalog, then browse and play the collection from the app.</p></details><details><summary>Which audio formats can I play?</summary><p>Play MP3 and FLAC, plus WAV (PCM), Ogg Vorbis, AAC/M4A, ALAC (Apple Lossless), APE, and Opus. For these additional formats, select <strong>mpv</strong> in <strong>Settings → Playback</strong>. The selected engine also applies to tag editor previews.</p></details><details><summary>Which formats can I edit tags in?</summary><p>Tag editing supports MP3 and FLAC, with experimental support for M4A, Ogg, Opus, and APE. Available fields vary by format. Saves are reread and verified, with any failures shown in the save report. WAV is read-only.</p></details><details><summary>Can I edit tags in another program?</summary><p>Yes. Run Catalog Report afterward to refresh catalog entries from changed files. It also lists missing or unreadable files that need your attention.</p></details><details><summary>Do I have to add every file to the catalog?</summary><p>No. You can drop audio files into the player or Playlist and play temporary entries. Those entries can also be saved in a playlist.</p></details><details><summary>Which platforms are supported?</summary><p>Development and testing currently focus on Windows. Linux compatibility work has started, but a Linux release is not yet ready.</p></details><details><summary>Can I keep listening with the player minimized?</summary><p>Yes. Playback continues when you minimize to the taskbar. Hover over the Music Molecule tray icon near the clock for a compact playback popup with artist, title, play/pause, stop, previous/next track, likes, mute, and volume. The icon stays available while the app runs; its popup appears only when the player is minimized. Enable Keep tray popup open when minimized in Settings → Playback to show it automatically each time you minimize. Hide popup dismisses it until the next minimize. Restoring the full player hides the popup without changing your setting.</p></details><details><summary>Will the app update itself?</summary><p>The planned Microsoft Store release will receive updates through Microsoft Store. Update instructions for direct downloads will be provided when those packages are available.</p></details></div></section>
+    <section class="download-section wrap" id="download"><div><p class="eyebrow">The next chapter</p><h2>Make room<br>for your music.</h2><p>Music Molecule is being refined for a public Windows release. Download links, version information, and release notes will live here.</p></div><div class="release-card"><span class="release-label">Windows desktop app</span><h3>A little more<br>fine-tuning.</h3><p>A public download is not available on this page yet.</p><span class="release-state">Downloads coming soon</span><a class="text-link" href="https://github.com/stuartambient/musicapp-intro/issues">Questions or feedback</a></div></section>
+  </main>
+  <footer class="footer wrap"><a class="brand" href="#"><img src="assets/molecule.svg?v=2" width="28" height="28" alt=""><span>music<span class="brand-light">molecule</span></span></a><p>For the love of a good collection.</p><span>© <span id="year">2026</span> Music Molecule</span></footer>
+  <dialog id="image-dialog" aria-label="Enlarged application screenshot"><button class="dialog-close" aria-label="Close screenshot" autofocus>Close</button><img src="assets/album-covers.png" alt="Music Molecule Covers view showing album artwork and playback controls"></dialog>
+</body>
 </html>
